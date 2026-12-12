@@ -12,7 +12,8 @@ Arduino UNO, Buzzer, PIR sensor, Breadboard and Wires
 
 <img width="534" height="487" alt="image" src="https://github.com/user-attachments/assets/6f5035e3-9a76-4ba6-b85c-7cdd26183728" />
 
-
+Wokwi link:
+https://wokwi.com/projects/483221892122117121
 
 Result:
 Whenever the sensor detects motion using the infrared sensors the buzzer will turn on and alert us.
