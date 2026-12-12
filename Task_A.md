@@ -10,7 +10,8 @@ Arduino UNO, Buzzer, PIR sensor, Breadboard and Wires
 
 4)Code:
 
-<img width="460" height="434" alt="image" src="https://github.com/user-attachments/assets/b5ceab4d-d14a-41d5-860c-959b2eb00cd6" />
+<img width="534" height="487" alt="image" src="https://github.com/user-attachments/assets/6f5035e3-9a76-4ba6-b85c-7cdd26183728" />
+
 
 
 Result:
